@@ -1,4 +1,6 @@
 <h1 align="center">Skillselion MCP</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-skillselion-skillselion-mcp-80b814e9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-skillselion-skillselion-mcp-80b814e9)
+
 
 <p align="center">
   <a href="https://skillselion.com"><img src="https://raw.githubusercontent.com/skillselion/skillselion-mcp/master/assets/skillselion-site.png" alt="skillselion.com - the #1 directory of Claude Code, Codex & Cursor skills, marketplaces & MCP servers: 86,207 tools total" width="92%"></a>
